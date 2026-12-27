@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q21.candidate_iff",
+    "Q21.free_newdist_card",
+    "Q21.overlap_bound",
+    "Q21.added_card",
+    "Q21.actual_sum_budget",
+    "Q21.actual_diff_budget",
+    "Q21.actual_mstd_budget",
+    "Q21.oldCross_iff",
+    "Q21.partner_card",
+    "Q21.actual_free_mstd_budget",
+    "Q21.actual_one_cheap",
+    "Q21.actual_large_exclusion",
+    "Q21.actual_pair_charge",
+    "Q21.actual_free_k7"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

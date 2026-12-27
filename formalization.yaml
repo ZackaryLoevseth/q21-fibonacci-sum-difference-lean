@@ -1,0 +1,170 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Three exceptional values in a Fibonacci set: a sharp bound for more sums than differences — scoped Lean companion",
+    "description": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B13"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Three exceptional values in a Fibonacci set: a sharp bound for more sums than differences",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, December 2026, private draft; no public paper identifier yet.",
+      "relationship": "formalizes",
+      "note": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized."
+    }
+  ],
+  "status": {
+    "scope": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent exact statement fidelity review passed. Pinned Lean direct compiler and target standard axiom audits passed. Official full mechanical run and registration not yet executed."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.candidate_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.free_newdist_card",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.overlap_bound",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.added_card",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_sum_budget",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_diff_budget",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_mstd_budget",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.oldCross_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.partner_card",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_free_mstd_budget",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_one_cheap",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_large_exclusion",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_pair_charge",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Actual finite-real-set sum/difference budget Eq. (1), free-point budget Eq. (3), pair charge Eq. (4), anchor and overlap identities, and large-core/free-case reductions under explicit support and deficit assumptions. Fibonacci-specific support bounds, compression, finite census and full M(3)=6 are not formalized.",
+        "lean": "Q21.actual_free_k7",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
